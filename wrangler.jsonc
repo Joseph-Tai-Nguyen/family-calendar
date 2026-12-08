@@ -17,12 +17,12 @@
 
   // Sessions, encrypted Google refresh tokens and calendar-feed tokens.
   // Create with: npx wrangler kv namespace create KV  -> paste the id below.
-  "kv_namespaces": [{ "binding": "KV", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }],
+  "kv_namespaces": [{ "binding": "KV", "id": "22a8b6cc654a4bdd9e9ad1e23948ba1f" }],
 
   "vars": {
     // Public origin of the app. Used to build the OAuth redirect URI (<APP_URL>/auth/callback).
     // Local dev goes through the Vite proxy, so it is the Vite origin.
-    "APP_URL": "http://localhost:5173",
+    "APP_URL": "http://family-calendar.joseph-ng.workers.dev",
     "SPREADSHEET_TITLE": "Family Calendar Data"
   }
 
